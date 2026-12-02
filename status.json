@@ -52,6 +52,22 @@
     "sweet.selfie.filters.snap": {
       "is_id": "1d2f3d31d",
 
+      "am_ba": "ca-app-pub-5990839505934941/6181663210",
+      "am_in": "ca-app-pub-5990839505934941/8221056083",
+      "am_na": "ca-app-pub-5990839505934941/5650733067",
+      
+      "app_id": "ca-app-pub-5990839505934941~6551695001",
+
+      "inf" : "data/filtersnap/inf",
+      "show_my_ad": false,
+
+      "interval": 50000,
+
+      "ads_list": ["am", "is"]
+    },
+    "sweet.selfie.filters.snap.pc_bps": {
+      "is_id": "1d2f3d31d",
+
       "am_ba": "ca-app-pub-3249188273676024/5058807716",
       "am_in": "ca-app-pub-3249188273676024/7188586538",
       "am_na": "ca-app-pub-3249188273676024/1119562707",
