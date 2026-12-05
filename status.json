@@ -50,7 +50,7 @@
       "ads_list": ["am", "is"]
     },
     "sweet.selfie.filters.snap": {
-      "is_id": "1d2f3d31d",
+      "is_id": "",
 
       "am_ba": "ca-app-pub-5990839505934941/6181663210",
       "am_in": "ca-app-pub-5990839505934941/8221056083",
@@ -63,7 +63,7 @@
 
       "interval": 50000,
 
-      "ads_list": ["am", "is"]
+      "ads_list": ["am"]
     },
     "sweet.selfie.filters.snap.pc_bps": {
       "is_id": "1d2f3d31d",
